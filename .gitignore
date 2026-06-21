@@ -15,6 +15,7 @@ target/
 
 #Application prop
 application.properties
+credentials.json
 
 ### IntelliJ IDEA ###
 .idea
